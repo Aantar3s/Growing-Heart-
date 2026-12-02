@@ -8,13 +8,7 @@ t.color("#FF69AF")
 t.fillcolor("#FF69AF")
 t.begin_fill() 
 
-#t.left(360)
-#t.forward(180)
-#t.left(360) 
-#t.forward(150) 
-#t.pendown()
-
-t.left(140)              # first big heart                                                                                                      <heart
+t.left(140)              # first big heart                                                                                  <heart
 t.forward(180) #                          ^first side
 t.circle(-90, 200) 
 
@@ -23,7 +17,7 @@ t.circle(-90, 200)
 t.forward(180)
 t.end_fill() 
 
-t.penup() #                                                                                                                                      <second heart
+t.penup() #                                                                                                                 <second heart
 t.setheading(0)
 t.goto(0, 30)
 t.color("#FF1C86")
@@ -39,8 +33,7 @@ t.left(120) #                             ^second side
 t.circle(-70, 200)
 t.forward(140)
 t.end_fill() 
-
-t.penup() #                                                                                                                                     <third heart
+t.penup() #                                                                                                                 <third heart
 t.setheading(0)
 t.goto(0, 50)
 t.color("#CE0060")
